@@ -7,7 +7,7 @@ from matplotlib.patches import FancyBboxPatch
 INK, INK2, EIXO = "#0b0b0b", "#52514e", "#c3c2b7"
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "DejaVu Serif"], "font.size": 7.5})
 NEUTRO, TLS, TCP, QUIC, BAIXO = "#eef0f6", "#e4e3dc", "#fbd9c9", "#c9eedf", "#f3f2ee"
-fig, ax = plt.subplots(figsize=(3.35, 1.75))
+fig, ax = plt.subplots(figsize=(3.35, 2.5))
 ax.set_xlim(0, 10); ax.set_ylim(-0.45, 4 * 0.82 + 0.4); ax.axis("off")
 H, G = 0.82, 0.08
 def caixa(x, y, w, h, txt, cor, bold=False):

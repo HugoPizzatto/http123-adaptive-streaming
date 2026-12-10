@@ -117,4 +117,4 @@ def figura_coluna(metrica, escala, rotulo_y, arquivo, compartilhar_y=True, titul
 figura_coluna("startup_ms", 1 / 1000, "Tempo de início (s)", "col_tempo_inicio.png", titulo_fig="Tempo de início")
 figura_coluna("bitrate_medio_kbps", 1, "Taxa média (kbps)", "col_taxa_bits.png", titulo_fig="Taxa de bits média")
 figura_coluna("vazao_media_kbps", 1 / 1000, "Vazão (Mbps)", "col_vazao.png", compartilhar_y=False,
-              titulo_fig="Vazão média estimada pelo player", altura=4.15)
+              titulo_fig="Vazão média estimada pelo player", altura=5.2)
