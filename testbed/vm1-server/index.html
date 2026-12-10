@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Benchmark HTTP ABR Stream</title>
+<script src="dash.all.min.js"></script>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; background: #1a1a1a; color: #fff; }
+  video { width: 720px; height: 405px; background: #000; }
+  #painel { margin-top: 15px; font-family: monospace; background: #2a2a2a; padding: 15px; border-radius: 5px; width: 690px; line-height: 1.5; }
+  button { margin-top: 15px; padding: 10px 20px; font-size: 16px; background: #4CAF50; color: #fff; border: none; cursor: pointer; border-radius: 5px; font-weight: bold; }
+</style>
+</head>
+<body>
+<h2>Avaliacao de Desempenho ABR (DASH)</h2>
+<video id="video" controls muted></video>
+<div id="painel">
+  <div>Teste: <span id="p_teste">-</span></div>
+  <div>Estado: <span id="p_estado">carregando</span></div>
+  <div>Resolucao: <span id="p_res">-</span> | Bitrate: <span id="p_bitrate">-</span> kbps</div>
+  <div>Buffer: <span id="p_buffer">-</span> s | Vazao medida: <span id="p_vazao">-</span> kbps</div>
+  <div>Startup: <span id="p_startup">-</span> ms | Travamentos: <span id="p_stalls">0</span> (<span id="p_stalltempo">0.00</span> s)</div>
+  <div>Trocas de qualidade: <span id="p_trocas">0</span> | Protocolo dos segmentos: <span id="p_proto">-</span></div>
+</div>
+<button id="btnCsv">Baixar CSV agora</button>
+
+<script>
+// Parametros vindos do abrir_chrome.sh: ?proto=h3&cenario=cenario2
+const params = new URLSearchParams(window.location.search);
+const PROTO = params.get("proto") || "manual";
+const CENARIO = params.get("cenario") || "sem_cenario";
+const MANIFEST = "video/manifest.mpd";
+
+const video = document.getElementById("video");
+const player = dashjs.MediaPlayer().create();
+performance.setResourceTimingBufferSize(10000);
+
+let t0 = null;                // instante em que o teste comecou (ms)
+let startupMs = null;         // tempo ate o primeiro quadro tocar
+let stallInicio = null;       // inicio do travamento em andamento
+let stalls = 0;               // quantidade de travamentos
+let stallTotalMs = 0;         // tempo total travado (ms)
+let trocas = 0;               // trocas de qualidade efetivamente exibidas
+let qualidadeExibida = null;  // indice da qualidade na tela
+let terminou = false;
+let baixou = false;
+let amostrador = null;
+let ultimoTempoVideo = -1;    // para detectar video parado no final
+let stallTempoVideo = null;   // posicao do video quando o travamento comecou
+let estadoFinal = "fim";      // "fim", "abortado" ou "erro_<codigo>"
+let ultimoAvanco = null;      // ultimo instante em que o video andou (ms)
+let ultimoErro = null;        // codigo do ultimo erro do player, se houver
+// Sem nenhum avanco do video por LIMITE_S segundos = reproducao falhou (o teste e encerrado e salvo)
+const LIMITE_S = Number(params.get("limite")) || 300;
+
+const linhas = [[
+  "t_s", "estado", "tempo_video_s", "resolucao", "bitrate_kbps", "buffer_s",
+  "vazao_kbps", "startup_ms", "travamentos", "tempo_travado_s",
+  "trocas_qualidade", "protocolo_segmentos", "proto_pedido", "cenario"
+].join(",")];
+
+function agora() { return performance.now(); }
+
+// Protocolos realmente usados nos downloads da pasta /video/ (h3, h2 ou http/1.1)
+function protocolosUsados() {
+  const vistos = new Set();
+  performance.getEntriesByType("resource").forEach(function (e) {
+    if (e.name.indexOf("/video/") >= 0 && e.nextHopProtocol) vistos.add(e.nextHopProtocol);
+  });
+  return vistos.size ? Array.from(vistos).sort().join("|") : "-";
+}
+
+function infoQualidade(indice) {
+  const lista = player.getBitrateInfoListFor("video") || [];
+  const q = lista[indice];
+  if (q === undefined) return { res: "-", kbps: "" };
+  return { res: q.width + "x" + q.height, kbps: Math.round(q.bitrate / 1000) };
+}
+
+function estadoAtual() {
+  if (terminou) return estadoFinal;
+  if (startupMs === null) return "iniciando";
+  if (stallInicio !== null) return "travado";
+  return "tocando";
+}
+
+function amostrar() {
+  if (terminou) return;
+  // Alguns navegadores nao disparam "ended": se o video esta no ultimo segundo
+  // e o tempo parou de andar desde a amostra anterior, o teste acabou.
+  const noFinal = isFinite(video.duration) && video.duration > 0 &&
+                  video.currentTime >= video.duration - 1;
+  if (startupMs !== null && noFinal && video.currentTime === ultimoTempoVideo) {
+    finalizar();
+    return;
+  }
+  if (video.currentTime !== ultimoTempoVideo) ultimoAvanco = agora();
+  ultimoTempoVideo = video.currentTime;
+  // Video parado (ou sem comecar) por LIMITE_S segundos: registra a falha em vez de esperar para sempre
+  if (agora() - ultimoAvanco > LIMITE_S * 1000) {
+    finalizar(ultimoErro !== null ? "erro_" + ultimoErro : "abortado");
+    return;
+  }
+  registrarLinha();
+}
+
+function registrarLinha() {
+  const t = (agora() - t0) / 1000;
+  const indice = qualidadeExibida !== null ? qualidadeExibida : player.getQualityFor("video");
+  const q = infoQualidade(indice);
+  const buffer = player.getBufferLength("video") || 0;
+  const vazao = Math.round(player.getAverageThroughput("video") || 0);
+  const travadoMs = stallTotalMs + (stallInicio !== null ? agora() - stallInicio : 0);
+  const proto = protocolosUsados();
+  const estado = estadoAtual();
+
+  linhas.push([
+    t.toFixed(1), estado, video.currentTime.toFixed(2), q.res, q.kbps, buffer.toFixed(2),
+    vazao, startupMs !== null ? Math.round(startupMs) : "", stalls, (travadoMs / 1000).toFixed(2),
+    trocas, proto, PROTO, CENARIO
+  ].join(","));
+
+  document.getElementById("p_estado").innerText = estado;
+  document.getElementById("p_res").innerText = q.res;
+  document.getElementById("p_bitrate").innerText = q.kbps;
+  document.getElementById("p_buffer").innerText = buffer.toFixed(2);
+  document.getElementById("p_vazao").innerText = vazao;
+  document.getElementById("p_stalls").innerText = stalls;
+  document.getElementById("p_stalltempo").innerText = (travadoMs / 1000).toFixed(2);
+  document.getElementById("p_trocas").innerText = trocas;
+  document.getElementById("p_proto").innerText = proto;
+}
+
+function baixarCsv() {
+  const d = new Date();
+  const dois = function (n) { return String(n).padStart(2, "0"); };
+  const carimbo = d.getFullYear() + dois(d.getMonth() + 1) + dois(d.getDate()) + "-" +
+                  dois(d.getHours()) + dois(d.getMinutes()) + dois(d.getSeconds());
+  const blob = new Blob([linhas.join("\n") + "\n"], { type: "text/csv" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "metricas_" + PROTO + "_" + CENARIO + "_" + carimbo + ".csv";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+
+// Primeiro quadro tocando = fim do startup; "playing" depois de travar = fim do travamento
+video.addEventListener("playing", function () {
+  if (startupMs === null) {
+    startupMs = agora() - t0;
+    document.getElementById("p_startup").innerText = Math.round(startupMs);
+  } else if (stallInicio !== null) {
+    stallTotalMs += agora() - stallInicio;
+    stallInicio = null;
+  }
+});
+
+// "waiting" depois que o video ja comecou = buffer secou (travamento)
+video.addEventListener("waiting", function () {
+  if (startupMs !== null && stallInicio === null && video.seeking === false && terminou === false) {
+    stallInicio = agora();
+    stallTempoVideo = video.currentTime;
+    stalls++;
+  }
+});
+
+function finalizar(motivo) {
+  if (terminou) return;
+  estadoFinal = (typeof motivo === "string") ? motivo : "fim";
+  if (stallInicio !== null) {
+    // Uma "espera" que comecou no ultimo segundo e o fim do video, nao travamento
+    if (estadoFinal === "fim" && isFinite(video.duration) && stallTempoVideo >= video.duration - 1) {
+      stalls--;
+    } else {
+      stallTotalMs += agora() - stallInicio;
+    }
+    stallInicio = null;
+  }
+  clearInterval(amostrador);
+  terminou = true;
+  registrarLinha();    // ultima linha, com o estado final
+  document.getElementById("p_estado").innerText = estadoFinal + " - CSV baixado";
+  if (baixou === false) { baixou = true; baixarCsv(); }
+}
+
+video.addEventListener("ended", function () { finalizar("fim"); });
+
+// Erros do player ou do navegador: guarda o codigo para registrar se a reproducao nao se recuperar
+player.on(dashjs.MediaPlayer.events.ERROR, function (e) {
+  const err = e && e.error ? e.error : e;
+  ultimoErro = "dash" + (err && err.code !== undefined ? err.code : "");
+});
+video.addEventListener("error", function () {
+  ultimoErro = "video" + (video.error ? video.error.code : "");
+});
+
+player.on(dashjs.MediaPlayer.events.QUALITY_CHANGE_RENDERED, function (e) {
+  if (e.mediaType === "video") {
+    if (qualidadeExibida !== null && e.newQuality !== qualidadeExibida) trocas++;
+    qualidadeExibida = e.newQuality;
+  }
+});
+
+document.getElementById("btnCsv").addEventListener("click", baixarCsv);
+
+// O teste comeca sozinho quando a pagina termina de carregar
+window.addEventListener("load", function () {
+  document.getElementById("p_teste").innerText = PROTO + " / " + CENARIO;
+  t0 = agora();
+  ultimoAvanco = t0;
+  player.initialize(video, MANIFEST, true);
+  amostrador = setInterval(amostrar, 1000);
+});
+</script>
+</body>
+</html>
