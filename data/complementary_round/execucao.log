@@ -1,0 +1,249 @@
+2026-11-15 09:21:32 === TESTE: h2 e h3 com perda5 ===
+09:21:44 rede limpa (sem limitacoes)
+coleta iniciada: h2_extra_teste
+09:21:45 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:21:35 INICIO   h2_extra_teste
+09:21:35 Abrindo Chrome: protocolo=h2 cenario=extra_teste
+09:24:03 rede limpa (sem limitacoes)
+coleta encerrada: h2_extra_teste
+total 752
+drwxrwxr-x 2 aluno aluno   4096 Nov 15 09:24 .
+drwxrwxr-x 3 aluno aluno   4096 Nov 15 09:21 ..
+-rw-rw-r-- 1 aluno aluno   2648 Nov 15 09:24 nstat.txt
+-rw-rw-r-- 1 aluno aluno 757599 Nov 15 09:24 ss.txt
+2026-11-15 09:23:52 FIM      h2_extra_teste (130s)
+09:24:08 rede limpa (sem limitacoes)
+coleta iniciada: h3_extra_teste
+09:24:09 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:24:01 INICIO   h3_extra_teste
+09:24:01 Abrindo Chrome: protocolo=h3 cenario=extra_teste
+09:26:12 rede limpa (sem limitacoes)
+coleta encerrada: h3_extra_teste
+total 32616
+drwxrwxr-x 2 aluno aluno     4096 Nov 15 09:27 .
+drwxrwxr-x 4 aluno aluno     4096 Nov 15 09:24 ..
+-rw-r--r-- 1 caddy caddy 16901940 Nov 15 09:26 254b665a0ed6d7df_server.sqlog
+-rw-r--r-- 1 caddy caddy   840985 Nov 15 09:25 683319b1b7d92097_server.sqlog
+-rw-r--r-- 1 caddy caddy    13247 Nov 15 09:25 8b061e10d0d9078e_server.sqlog
+-rw-r--r-- 1 caddy caddy   460989 Nov 15 09:25 e6869bdec2d88ba0_server.sqlog
+-rw-r--r-- 1 caddy caddy 15119131 Nov 15 09:26 f654c967c7f55abd_server.sqlog
+-rw-rw-r-- 1 aluno aluno     1493 Nov 15 09:27 nstat.txt
+-rw-rw-r-- 1 aluno aluno    34523 Nov 15 09:27 ss.txt
+2026-11-15 09:26:57 FIM      h3_extra_teste (125s)
+09:27:01 rede limpa (sem limitacoes)
+2026-11-15 09:27:03 === FIM. CSVs da rodada extra: 0 de 9 ===
+2026-11-15 09:28:40 === RODADA EXTRA: perda5, 9 testes ===
+2026-11-15 09:28:40 --- repeticao 1 de 3 ---
+09:28:39 rede limpa (sem limitacoes)
+coleta iniciada: h1_extra_perda5_r1
+09:28:40 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:28:44 INICIO   h1_extra_perda5_r1
+09:28:44 Abrindo Chrome: protocolo=h1 cenario=extra_perda5_r1
+09:30:52 rede limpa (sem limitacoes)
+coleta encerrada: h1_extra_perda5_r1
+total 1252
+drwxrwxr-x 2 aluno aluno    4096 Nov 15 09:31 .
+drwxrwxr-x 5 aluno aluno    4096 Nov 15 09:29 ..
+-rw-rw-r-- 1 aluno aluno    3583 Nov 15 09:31 nstat.txt
+-rw-rw-r-- 1 aluno aluno 1267535 Nov 15 09:31 ss.txt
+2026-11-15 09:30:55 FIM      h1_extra_perda5_r1 (125s)
+09:30:58 rede limpa (sem limitacoes)
+coleta iniciada: h3_extra_perda5_r1
+09:30:59 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:31:03 INICIO   h3_extra_perda5_r1
+09:31:03 Abrindo Chrome: protocolo=h3 cenario=extra_perda5_r1
+09:33:12 rede limpa (sem limitacoes)
+coleta encerrada: h3_extra_perda5_r1
+total 33156
+drwxrwxr-x 2 aluno aluno     4096 Nov 15 09:34 .
+drwxrwxr-x 6 aluno aluno     4096 Nov 15 09:31 ..
+-rw-r--r-- 1 caddy caddy    24919 Nov 15 09:32 1a874a1ad94fb23d_server.sqlog
+-rw-r--r-- 1 caddy caddy 18877040 Nov 15 09:33 2810a30d0c476d3e_server.sqlog
+-rw-r--r-- 1 caddy caddy  1187029 Nov 15 09:32 2d7ca90adb89ac14_server.sqlog
+-rw-r--r-- 1 caddy caddy   483693 Nov 15 09:32 95c15146bbd4e8be_server.sqlog
+-rw-r--r-- 1 caddy caddy    11553 Nov 15 09:32 d805f0e3eb9a8bd7_server.sqlog
+-rw-r--r-- 1 caddy caddy 13306238 Nov 15 09:33 ff09bee0694ad187_server.sqlog
+-rw-rw-r-- 1 aluno aluno     1163 Nov 15 09:34 nstat.txt
+-rw-rw-r-- 1 aluno aluno    35028 Nov 15 09:34 ss.txt
+2026-11-15 09:34:00 FIM      h3_extra_perda5_r1 (125s)
+09:34:03 rede limpa (sem limitacoes)
+coleta iniciada: h2_extra_perda5_r1
+09:34:04 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:34:08 INICIO   h2_extra_perda5_r1
+09:34:08 Abrindo Chrome: protocolo=h2 cenario=extra_perda5_r1
+09:36:17 rede limpa (sem limitacoes)
+coleta encerrada: h2_extra_perda5_r1
+total 656
+drwxrwxr-x 2 aluno aluno   4096 Nov 15 09:36 .
+drwxrwxr-x 7 aluno aluno   4096 Nov 15 09:34 ..
+-rw-rw-r-- 1 aluno aluno   2978 Nov 15 09:36 nstat.txt
+-rw-rw-r-- 1 aluno aluno 656494 Nov 15 09:36 ss.txt
+2026-11-15 09:36:20 FIM      h2_extra_perda5_r1 (125s)
+2026-11-15 09:36:25 --- repeticao 2 de 3 ---
+09:36:23 rede limpa (sem limitacoes)
+coleta iniciada: h3_extra_perda5_r2
+09:36:24 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:36:28 INICIO   h3_extra_perda5_r2
+09:36:28 Abrindo Chrome: protocolo=h3 cenario=extra_perda5_r2
+09:38:37 rede limpa (sem limitacoes)
+coleta encerrada: h3_extra_perda5_r2
+total 32944
+drwxrwxr-x 2 aluno aluno     4096 Nov 15 09:39 .
+drwxrwxr-x 8 aluno aluno     4096 Nov 15 09:36 ..
+-rw-r--r-- 1 caddy caddy   482942 Nov 15 09:37 4451e2843c78885d_server.sqlog
+-rw-r--r-- 1 caddy caddy    14504 Nov 15 09:37 939c4069084c29f1_server.sqlog
+-rw-r--r-- 1 caddy caddy    11349 Nov 15 09:37 a5167048ae6366f5_server.sqlog
+-rw-r--r-- 1 caddy caddy 10017346 Nov 15 09:39 afea9befa48eb124_server.sqlog
+-rw-r--r-- 1 caddy caddy  1212945 Nov 15 09:37 bad516670b790347_server.sqlog
+-rw-r--r-- 1 caddy caddy 21346455 Nov 15 09:38 dd1472039c78c2d4_server.sqlog
+-rw-r--r-- 1 caddy caddy   587813 Nov 15 09:38 e7e63a25740e3603_server.sqlog
+-rw-rw-r-- 1 aluno aluno     2263 Nov 15 09:39 nstat.txt
+-rw-rw-r-- 1 aluno aluno    34707 Nov 15 09:39 ss.txt
+2026-11-15 09:39:25 FIM      h3_extra_perda5_r2 (125s)
+09:39:28 rede limpa (sem limitacoes)
+coleta iniciada: h2_extra_perda5_r2
+09:39:28 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:39:33 INICIO   h2_extra_perda5_r2
+09:39:33 Abrindo Chrome: protocolo=h2 cenario=extra_perda5_r2
+09:41:41 rede limpa (sem limitacoes)
+coleta encerrada: h2_extra_perda5_r2
+total 668
+drwxrwxr-x 2 aluno aluno   4096 Nov 15 09:42 .
+drwxrwxr-x 9 aluno aluno   4096 Nov 15 09:39 ..
+-rw-rw-r-- 1 aluno aluno   2373 Nov 15 09:42 nstat.txt
+-rw-rw-r-- 1 aluno aluno 668224 Nov 15 09:42 ss.txt
+2026-11-15 09:41:44 FIM      h2_extra_perda5_r2 (125s)
+09:41:47 rede limpa (sem limitacoes)
+coleta iniciada: h1_extra_perda5_r2
+09:41:48 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:41:52 INICIO   h1_extra_perda5_r2
+09:41:53 Abrindo Chrome: protocolo=h1 cenario=extra_perda5_r2
+09:44:02 rede limpa (sem limitacoes)
+coleta encerrada: h1_extra_perda5_r2
+total 1216
+drwxrwxr-x  2 aluno aluno    4096 Nov 15 09:44 .
+drwxrwxr-x 10 aluno aluno    4096 Nov 15 09:42 ..
+-rw-rw-r--  1 aluno aluno    3308 Nov 15 09:44 nstat.txt
+-rw-rw-r--  1 aluno aluno 1232129 Nov 15 09:44 ss.txt
+2026-11-15 09:44:04 FIM      h1_extra_perda5_r2 (125s)
+2026-11-15 09:44:09 --- repeticao 3 de 3 ---
+09:44:08 rede limpa (sem limitacoes)
+coleta iniciada: h1_extra_perda5_r3
+09:44:08 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:44:13 INICIO   h1_extra_perda5_r3
+09:44:13 Abrindo Chrome: protocolo=h1 cenario=extra_perda5_r3
+09:46:16 rede limpa (sem limitacoes)
+coleta encerrada: h1_extra_perda5_r3
+total 1084
+drwxrwxr-x  2 aluno aluno    4096 Nov 15 09:46 .
+drwxrwxr-x 11 aluno aluno    4096 Nov 15 09:44 ..
+-rw-rw-r--  1 aluno aluno    2593 Nov 15 09:46 nstat.txt
+-rw-rw-r--  1 aluno aluno 1093858 Nov 15 09:46 ss.txt
+2026-11-15 09:46:19 FIM      h1_extra_perda5_r3 (120s)
+09:46:22 rede limpa (sem limitacoes)
+coleta iniciada: h3_extra_perda5_r3
+09:46:23 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:46:27 INICIO   h3_extra_perda5_r3
+09:46:28 Abrindo Chrome: protocolo=h3 cenario=extra_perda5_r3
+09:52:47 rede limpa (sem limitacoes)
+coleta encerrada: h3_extra_perda5_r3
+total 19100
+drwxrwxr-x  2 aluno aluno     4096 Nov 15 09:54 .
+drwxrwxr-x 12 aluno aluno     4096 Nov 15 09:46 ..
+-rw-r--r--  1 caddy caddy     8893 Nov 15 09:54 2524f93fb6d3812d_server.sqlog
+-rw-r--r--  1 caddy caddy     8381 Nov 15 09:54 4c91703b5a461f63_server.sqlog
+-rw-r--r--  1 caddy caddy     7833 Nov 15 09:54 864e145fb05954de_server.sqlog
+-rw-r--r--  1 caddy caddy    13415 Nov 15 09:54 bcecace6aeaede58_server.sqlog
+-rw-r--r--  1 caddy caddy   484234 Nov 15 09:47 ccc562675cf68a07_server.sqlog
+-rw-r--r--  1 caddy caddy  1264312 Nov 15 09:47 e751bb0f08813eab_server.sqlog
+-rw-r--r--  1 caddy caddy    11338 Nov 15 09:47 f7897dc6936657e5_server.sqlog
+-rw-r--r--  1 caddy caddy 17702238 Nov 15 09:54 f9285c661b4ca8bc_server.sqlog
+-rw-r--r--  1 caddy caddy    14008 Nov 15 09:47 fc8b306f1fb11a5a_server.sqlog
+-rw-rw-r--  1 aluno aluno     2263 Nov 15 09:54 nstat.txt
+-rw-rw-r--  1 aluno aluno    12029 Nov 15 09:54 ss.txt
+2026-11-15 09:53:35 FIM      h3_extra_perda5_r3 (375s)
+09:53:39 rede limpa (sem limitacoes)
+coleta iniciada: h2_extra_perda5_r3
+09:53:39 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:53:44 INICIO   h2_extra_perda5_r3
+09:53:44 Abrindo Chrome: protocolo=h2 cenario=extra_perda5_r3
+09:55:53 rede limpa (sem limitacoes)
+coleta encerrada: h2_extra_perda5_r3
+total 672
+drwxrwxr-x  2 aluno aluno   4096 Nov 15 09:56 .
+drwxrwxr-x 13 aluno aluno   4096 Nov 15 09:54 ..
+-rw-rw-r--  1 aluno aluno   2813 Nov 15 09:56 nstat.txt
+-rw-rw-r--  1 aluno aluno 673136 Nov 15 09:56 ss.txt
+2026-11-15 09:55:55 FIM      h2_extra_perda5_r3 (125s)
+09:55:59 rede limpa (sem limitacoes)
+2026-11-15 09:56:01 === FIM. CSVs da rodada extra: 9 de 9 ===
+2026-11-15 09:57:51 === RODADA EXTRA: perda5, 9 testes ===
+2026-11-15 09:57:52 --- repeticao 1 de 3 ---
+2026-11-15 09:57:52 PULANDO  h3_extra_perda5_r1 (ja existe)
+2026-11-15 09:57:52 PULANDO  h1_extra_perda5_r1 (ja existe)
+2026-11-15 09:57:52 PULANDO  h2_extra_perda5_r1 (ja existe)
+2026-11-15 09:57:52 --- repeticao 2 de 3 ---
+2026-11-15 09:57:52 PULANDO  h1_extra_perda5_r2 (ja existe)
+2026-11-15 09:57:52 PULANDO  h3_extra_perda5_r2 (ja existe)
+2026-11-15 09:57:52 PULANDO  h2_extra_perda5_r2 (ja existe)
+2026-11-15 09:57:52 --- repeticao 3 de 3 ---
+09:57:50 rede limpa (sem limitacoes)
+coleta iniciada: h3_extra_perda5_r3
+09:57:51 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 09:57:55 INICIO   h3_extra_perda5_r3
+09:57:55 Abrindo Chrome: protocolo=h3 cenario=extra_perda5_r3
+10:04:15 rede limpa (sem limitacoes)
+coleta encerrada: h3_extra_perda5_r3
+total 17144
+drwxrwxr-x  2 aluno aluno     4096 Nov 15 10:05 .
+drwxrwxr-x 14 aluno aluno     4096 Nov 15 09:58 ..
+-rw-r--r--  1 caddy caddy   479146 Nov 15 09:58 29a307a8f20afc01_server.sqlog
+-rw-r--r--  1 caddy caddy    13785 Nov 15 10:05 334a4e096e5a7739_server.sqlog
+-rw-r--r--  1 caddy caddy  1240562 Nov 15 09:58 5f4b37c82dda086d_server.sqlog
+-rw-r--r--  1 caddy caddy    11237 Nov 15 09:58 602bf5e3baffe712_server.sqlog
+-rw-r--r--  1 caddy caddy     8873 Nov 15 10:05 636d8fc7b3690213_server.sqlog
+-rw-r--r--  1 caddy caddy     9373 Nov 15 10:05 954eab37697544af_server.sqlog
+-rw-r--r--  1 caddy caddy    10903 Nov 15 09:58 9d4ce5a8ad72674a_server.sqlog
+-rw-r--r--  1 caddy caddy     9027 Nov 15 10:05 c0ec32ef6bcc0436_server.sqlog
+-rw-r--r--  1 caddy caddy 15724085 Nov 15 10:05 ec2d50d9cbbbfa96_server.sqlog
+-rw-r--r--  1 caddy caddy     8192 Nov 15 10:05 f12f2ae3f663014a_server.sqlog
+-rw-rw-r--  1 aluno aluno     1713 Nov 15 10:05 nstat.txt
+-rw-rw-r--  1 aluno aluno    12167 Nov 15 10:05 ss.txt
+2026-11-15 10:05:03 FIM      h3_extra_perda5_r3 (375s)
+2026-11-15 10:05:08 PULANDO  h2_extra_perda5_r3 (ja existe)
+2026-11-15 10:05:08 PULANDO  h1_extra_perda5_r3 (ja existe)
+10:05:06 rede limpa (sem limitacoes)
+2026-11-15 10:05:08 === FIM. CSVs da rodada extra: 9 de 9 ===
+2026-11-15 10:08:41 === RODADA EXTRA: perda5, 9 testes ===
+2026-11-15 10:08:41 --- repeticao 1 de 3 ---
+2026-11-15 10:08:41 PULANDO  h3_extra_perda5_r1 (ja existe)
+2026-11-15 10:08:41 PULANDO  h1_extra_perda5_r1 (ja existe)
+2026-11-15 10:08:41 PULANDO  h2_extra_perda5_r1 (ja existe)
+2026-11-15 10:08:41 --- repeticao 2 de 3 ---
+2026-11-15 10:08:41 PULANDO  h3_extra_perda5_r2 (ja existe)
+2026-11-15 10:08:41 PULANDO  h2_extra_perda5_r2 (ja existe)
+2026-11-15 10:08:41 PULANDO  h1_extra_perda5_r2 (ja existe)
+2026-11-15 10:08:41 --- repeticao 3 de 3 ---
+10:08:40 rede limpa (sem limitacoes)
+coleta iniciada: h3_extra_perda5_r3
+10:08:41 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 10:08:45 INICIO   h3_extra_perda5_r3
+10:08:45 Abrindo Chrome: protocolo=h3 cenario=extra_perda5_r3
+10:10:53 rede limpa (sem limitacoes)
+coleta encerrada: h3_extra_perda5_r3
+total 21676
+drwxrwxr-x  2 aluno aluno     4096 Nov 15 10:11 .
+drwxrwxr-x 15 aluno aluno     4096 Nov 15 10:08 ..
+-rw-r--r--  1 caddy caddy 19634651 Nov 15 10:10 416f168f43578562_server.sqlog
+-rw-r--r--  1 caddy caddy    13866 Nov 15 10:09 4686b7ad36eaaa04_server.sqlog
+-rw-r--r--  1 caddy caddy   498650 Nov 15 10:09 6e3d800ef928c0ff_server.sqlog
+-rw-r--r--  1 caddy caddy   442521 Nov 15 10:10 74de158d599745a3_server.sqlog
+-rw-r--r--  1 caddy caddy  1270899 Nov 15 10:09 ab6f73f50f74b4d3_server.sqlog
+-rw-r--r--  1 caddy caddy   270890 Nov 15 10:10 c9e803576352a4e6_server.sqlog
+-rw-rw-r--  1 aluno aluno     2043 Nov 15 10:11 nstat.txt
+-rw-rw-r--  1 aluno aluno    34707 Nov 15 10:11 ss.txt
+2026-11-15 10:11:41 FIM      h3_extra_perda5_r3 (125s)
+2026-11-15 10:11:46 PULANDO  h2_extra_perda5_r3 (ja existe)
+2026-11-15 10:11:46 PULANDO  h1_extra_perda5_r3 (ja existe)
+10:11:45 rede limpa (sem limitacoes)
+2026-11-15 10:11:47 === FIM. CSVs da rodada extra: 9 de 9 ===

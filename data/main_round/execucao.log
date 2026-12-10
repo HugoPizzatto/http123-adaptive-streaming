@@ -1,0 +1,953 @@
+2026-11-14 19:02:52 === EXPERIMENTO COMPLETO: 150 testes ===
+2026-11-14 19:02:52 --- repeticao 1 de 5 ---
+19:02:53 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 19:02:55 INICIO   h3 banda5_r1
+19:02:55 Abrindo Chrome: protocolo=h3 cenario=banda5_r1
+2026-11-14 19:05:04 FIM      h3 banda5_r1 (125s)
+19:05:10 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 19:05:12 INICIO   h2 banda1_r1
+19:05:12 Abrindo Chrome: protocolo=h2 cenario=banda1_r1
+2026-11-14 19:07:27 FIM      h2 banda1_r1 (130s)
+19:07:33 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 19:07:35 INICIO   h3 lat200_r1
+19:07:36 Abrindo Chrome: protocolo=h3 cenario=lat200_r1
+2026-11-14 19:09:50 FIM      h3 lat200_r1 (130s)
+19:09:58 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 19:10:00 INICIO   h2 banda5_r1
+19:10:00 Abrindo Chrome: protocolo=h2 cenario=banda5_r1
+2026-11-14 19:12:09 FIM      h2 banda5_r1 (125s)
+19:12:15 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 19:12:17 INICIO   h1 perda1_r1
+19:12:17 Abrindo Chrome: protocolo=h1 cenario=perda1_r1
+2026-11-14 19:14:27 FIM      h1 perda1_r1 (125s)
+19:14:32 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 19:14:34 INICIO   h2 perda5_r1
+19:14:35 Abrindo Chrome: protocolo=h2 cenario=perda5_r1
+2026-11-14 19:16:44 FIM      h2 perda5_r1 (125s)
+19:16:50 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 19:16:52 INICIO   h1 lat100_r1
+19:16:53 Abrindo Chrome: protocolo=h1 cenario=lat100_r1
+2026-11-14 19:19:02 FIM      h1 lat100_r1 (125s)
+19:19:09 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 19:19:11 INICIO   h2 perda1_r1
+19:25:22 Abrindo Chrome: protocolo=h2 cenario=perda1_r1
+2026-11-14 19:27:32 FIM      h2 perda1_r1 (125s)
+19:27:38 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 19:27:40 INICIO   h3 perda2_r1
+19:27:40 Abrindo Chrome: protocolo=h3 cenario=perda2_r1
+2026-11-14 19:29:49 FIM      h3 perda2_r1 (125s)
+19:29:56 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 19:29:58 INICIO   h2 banda2_r1
+19:29:58 Abrindo Chrome: protocolo=h2 cenario=banda2_r1
+2026-11-14 19:32:12 FIM      h2 banda2_r1 (130s)
+19:32:18 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 19:32:20 INICIO   h1 perda5_r1
+19:32:20 Abrindo Chrome: protocolo=h1 cenario=perda5_r1
+2026-11-14 19:34:29 FIM      h1 perda5_r1 (125s)
+19:34:35 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 19:34:37 INICIO   h3 lat100_r1
+19:34:38 Abrindo Chrome: protocolo=h3 cenario=lat100_r1
+2026-11-14 19:36:47 FIM      h3 lat100_r1 (125s)
+19:36:54 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 19:36:56 INICIO   h2 base_r1
+19:36:56 Abrindo Chrome: protocolo=h2 cenario=base_r1
+2026-11-14 19:39:05 FIM      h2 base_r1 (125s)
+19:39:11 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 19:39:13 INICIO   h3 base_r1
+19:39:13 Abrindo Chrome: protocolo=h3 cenario=base_r1
+2026-11-14 19:41:23 FIM      h3 base_r1 (125s)
+19:41:28 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 19:41:30 INICIO   h1 banda5_r1
+19:41:31 Abrindo Chrome: protocolo=h1 cenario=banda5_r1
+2026-11-14 19:43:40 FIM      h1 banda5_r1 (125s)
+19:43:46 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 19:43:48 INICIO   h2 lat100_r1
+19:44:19 Abrindo Chrome: protocolo=h2 cenario=lat100_r1
+2026-11-14 19:46:29 FIM      h2 lat100_r1 (125s)
+19:46:35 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 19:46:37 INICIO   h1 perda2_r1
+19:46:39 Abrindo Chrome: protocolo=h1 cenario=perda2_r1
+2026-11-14 20:01:41 TIMEOUT  h1 perda2_r1 (sem CSV apos 900s)
+2026-11-14 20:01:45 FIM      h1 perda2_r1 (900s)
+20:01:50 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 20:01:52 INICIO   h2 lat50_r1
+20:01:53 Abrindo Chrome: protocolo=h2 cenario=lat50_r1
+2026-11-14 20:04:02 FIM      h2 lat50_r1 (125s)
+20:04:08 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 20:04:10 INICIO   h1 lat50_r1
+20:04:11 Abrindo Chrome: protocolo=h1 cenario=lat50_r1
+2026-11-14 20:06:20 FIM      h1 lat50_r1 (125s)
+20:06:26 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 20:06:28 INICIO   h3 perda1_r1
+20:06:28 Abrindo Chrome: protocolo=h3 cenario=perda1_r1
+2026-11-14 20:08:38 FIM      h3 perda1_r1 (125s)
+20:08:43 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 20:08:45 INICIO   h3 banda1_r1
+20:08:46 Abrindo Chrome: protocolo=h3 cenario=banda1_r1
+2026-11-14 20:11:00 FIM      h3 banda1_r1 (130s)
+20:11:06 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 20:11:08 INICIO   h2 lat200_r1
+20:11:09 Abrindo Chrome: protocolo=h2 cenario=lat200_r1
+2026-11-14 20:13:23 FIM      h2 lat200_r1 (130s)
+20:13:31 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 20:13:33 INICIO   h3 perda5_r1
+20:13:33 Abrindo Chrome: protocolo=h3 cenario=perda5_r1
+2026-11-14 20:15:42 FIM      h3 perda5_r1 (125s)
+20:15:48 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 20:15:50 INICIO   h1 banda2_r1
+20:15:50 Abrindo Chrome: protocolo=h1 cenario=banda2_r1
+2026-11-14 20:18:05 FIM      h1 banda2_r1 (130s)
+20:18:11 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 20:18:13 INICIO   h3 lat50_r1
+20:18:13 Abrindo Chrome: protocolo=h3 cenario=lat50_r1
+2026-11-14 20:20:23 FIM      h3 lat50_r1 (125s)
+20:20:29 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 20:20:31 INICIO   h1 banda1_r1
+20:20:31 Abrindo Chrome: protocolo=h1 cenario=banda1_r1
+2026-11-14 20:22:45 FIM      h1 banda1_r1 (130s)
+20:22:51 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 20:22:53 INICIO   h2 perda2_r1
+20:22:53 Abrindo Chrome: protocolo=h2 cenario=perda2_r1
+2026-11-14 20:25:03 FIM      h2 perda2_r1 (125s)
+20:25:08 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 20:25:10 INICIO   h1 base_r1
+20:25:10 Abrindo Chrome: protocolo=h1 cenario=base_r1
+2026-11-14 20:27:20 FIM      h1 base_r1 (125s)
+20:27:26 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 20:27:28 INICIO   h3 banda2_r1
+20:27:28 Abrindo Chrome: protocolo=h3 cenario=banda2_r1
+2026-11-14 20:29:42 FIM      h3 banda2_r1 (130s)
+20:29:48 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 20:29:50 INICIO   h1 lat200_r1
+20:29:51 Abrindo Chrome: protocolo=h1 cenario=lat200_r1
+2026-11-14 20:32:05 FIM      h1 lat200_r1 (130s)
+2026-11-14 20:32:10 --- repeticao 2 de 5 ---
+20:32:13 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 20:32:15 INICIO   h2 banda1_r2
+20:32:15 Abrindo Chrome: protocolo=h2 cenario=banda1_r2
+2026-11-14 20:34:29 FIM      h2 banda1_r2 (130s)
+20:34:35 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 20:34:37 INICIO   h1 banda5_r2
+20:34:37 Abrindo Chrome: protocolo=h1 cenario=banda5_r2
+2026-11-14 20:36:46 FIM      h1 banda5_r2 (125s)
+20:36:52 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 20:36:54 INICIO   h3 lat100_r2
+20:36:55 Abrindo Chrome: protocolo=h3 cenario=lat100_r2
+2026-11-14 20:39:04 FIM      h3 lat100_r2 (125s)
+20:39:11 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 20:39:13 INICIO   h2 lat100_r2
+20:39:13 Abrindo Chrome: protocolo=h2 cenario=lat100_r2
+2026-11-14 20:41:23 FIM      h2 lat100_r2 (125s)
+20:41:29 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 20:41:32 INICIO   h2 lat200_r2
+20:41:32 Abrindo Chrome: protocolo=h2 cenario=lat200_r2
+2026-11-14 20:43:47 FIM      h2 lat200_r2 (130s)
+20:43:54 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 20:43:56 INICIO   h3 base_r2
+20:43:56 Abrindo Chrome: protocolo=h3 cenario=base_r2
+2026-11-14 20:58:58 TIMEOUT  h3 base_r2 (sem CSV apos 900s)
+2026-11-14 20:59:02 FIM      h3 base_r2 (900s)
+20:59:08 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 20:59:10 INICIO   h1 lat50_r2
+20:59:10 Abrindo Chrome: protocolo=h1 cenario=lat50_r2
+2026-11-14 21:01:20 FIM      h1 lat50_r2 (125s)
+21:01:26 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 21:01:28 INICIO   h1 lat100_r2
+21:01:28 Abrindo Chrome: protocolo=h1 cenario=lat100_r2
+2026-11-14 21:03:38 FIM      h1 lat100_r2 (125s)
+21:03:44 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 21:03:46 INICIO   h2 banda2_r2
+21:03:46 Abrindo Chrome: protocolo=h2 cenario=banda2_r2
+2026-11-14 21:06:01 FIM      h2 banda2_r2 (130s)
+21:06:07 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 21:06:09 INICIO   h2 perda1_r2
+21:06:09 Abrindo Chrome: protocolo=h2 cenario=perda1_r2
+2026-11-14 21:08:18 FIM      h2 perda1_r2 (125s)
+21:08:24 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 21:08:26 INICIO   h3 lat200_r2
+21:08:27 Abrindo Chrome: protocolo=h3 cenario=lat200_r2
+2026-11-14 21:10:42 FIM      h3 lat200_r2 (130s)
+21:10:49 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 21:10:51 INICIO   h2 base_r2
+21:10:51 Abrindo Chrome: protocolo=h2 cenario=base_r2
+2026-11-14 21:13:01 FIM      h2 base_r2 (125s)
+21:13:06 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 21:13:08 INICIO   h1 perda5_r2
+21:13:09 Abrindo Chrome: protocolo=h1 cenario=perda5_r2
+2026-11-14 21:15:18 FIM      h1 perda5_r2 (125s)
+21:15:24 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 21:15:26 INICIO   h1 banda1_r2
+21:15:26 Abrindo Chrome: protocolo=h1 cenario=banda1_r2
+2026-11-14 21:17:40 FIM      h1 banda1_r2 (130s)
+21:17:46 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 21:17:48 INICIO   h1 lat200_r2
+21:17:49 Abrindo Chrome: protocolo=h1 cenario=lat200_r2
+2026-11-14 21:20:03 FIM      h1 lat200_r2 (130s)
+21:20:11 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 21:20:13 INICIO   h2 lat50_r2
+21:20:13 Abrindo Chrome: protocolo=h2 cenario=lat50_r2
+2026-11-14 21:22:23 FIM      h2 lat50_r2 (125s)
+21:22:29 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 21:22:31 INICIO   h2 banda5_r2
+21:22:31 Abrindo Chrome: protocolo=h2 cenario=banda5_r2
+2026-11-14 21:24:40 FIM      h2 banda5_r2 (125s)
+21:24:46 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 21:24:48 INICIO   h3 banda1_r2
+21:24:48 Abrindo Chrome: protocolo=h3 cenario=banda1_r2
+2026-11-14 21:27:03 FIM      h3 banda1_r2 (130s)
+21:27:08 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 21:27:10 INICIO   h3 perda1_r2
+21:27:11 Abrindo Chrome: protocolo=h3 cenario=perda1_r2
+2026-11-14 21:29:20 FIM      h3 perda1_r2 (125s)
+21:29:26 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 21:29:28 INICIO   h3 lat50_r2
+21:29:28 Abrindo Chrome: protocolo=h3 cenario=lat50_r2
+2026-11-14 21:31:38 FIM      h3 lat50_r2 (125s)
+21:31:44 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 21:31:46 INICIO   h2 perda5_r2
+21:31:47 Abrindo Chrome: protocolo=h2 cenario=perda5_r2
+2026-11-14 21:33:56 FIM      h2 perda5_r2 (125s)
+21:34:02 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 21:34:04 INICIO   h1 banda2_r2
+21:34:04 Abrindo Chrome: protocolo=h1 cenario=banda2_r2
+2026-11-14 21:36:13 FIM      h1 banda2_r2 (125s)
+21:36:19 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 21:36:21 INICIO   h3 perda5_r2
+21:36:21 Abrindo Chrome: protocolo=h3 cenario=perda5_r2
+2026-11-14 21:38:31 FIM      h3 perda5_r2 (125s)
+21:38:36 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 21:38:39 INICIO   h3 banda5_r2
+21:38:39 Abrindo Chrome: protocolo=h3 cenario=banda5_r2
+2026-11-14 21:40:48 FIM      h3 banda5_r2 (125s)
+21:40:54 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 21:40:56 INICIO   h2 perda2_r2
+21:40:56 Abrindo Chrome: protocolo=h2 cenario=perda2_r2
+2026-11-14 21:43:05 FIM      h2 perda2_r2 (125s)
+21:43:11 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 21:43:13 INICIO   h1 perda1_r2
+21:43:13 Abrindo Chrome: protocolo=h1 cenario=perda1_r2
+2026-11-14 21:45:23 FIM      h1 perda1_r2 (125s)
+21:45:28 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 21:45:30 INICIO   h3 perda2_r2
+21:45:30 Abrindo Chrome: protocolo=h3 cenario=perda2_r2
+2026-11-14 21:47:40 FIM      h3 perda2_r2 (125s)
+21:47:46 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 21:47:48 INICIO   h1 perda2_r2
+21:47:48 Abrindo Chrome: protocolo=h1 cenario=perda2_r2
+2026-11-14 21:49:57 FIM      h1 perda2_r2 (125s)
+21:50:03 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 21:50:05 INICIO   h3 banda2_r2
+21:50:05 Abrindo Chrome: protocolo=h3 cenario=banda2_r2
+2026-11-14 21:52:14 FIM      h3 banda2_r2 (125s)
+21:52:20 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 21:52:22 INICIO   h1 base_r2
+21:52:22 Abrindo Chrome: protocolo=h1 cenario=base_r2
+2026-11-14 21:54:32 FIM      h1 base_r2 (125s)
+2026-11-14 21:54:37 --- repeticao 3 de 5 ---
+21:54:38 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 21:54:40 INICIO   h2 perda2_r3
+21:54:40 Abrindo Chrome: protocolo=h2 cenario=perda2_r3
+2026-11-14 22:00:10 FIM      h2 perda2_r3 (325s)
+22:00:15 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 22:00:18 INICIO   h1 perda1_r3
+22:00:36 Abrindo Chrome: protocolo=h1 cenario=perda1_r3
+2026-11-14 22:02:46 FIM      h1 perda1_r3 (125s)
+22:02:51 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 22:02:54 INICIO   h1 lat100_r3
+22:02:54 Abrindo Chrome: protocolo=h1 cenario=lat100_r3
+2026-11-14 22:05:03 FIM      h1 lat100_r3 (125s)
+22:05:10 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 22:05:12 INICIO   h2 perda5_r3
+22:05:12 Abrindo Chrome: protocolo=h2 cenario=perda5_r3
+2026-11-14 22:07:26 FIM      h2 perda5_r3 (130s)
+22:07:32 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 22:07:34 INICIO   h3 banda5_r3
+22:07:34 Abrindo Chrome: protocolo=h3 cenario=banda5_r3
+2026-11-14 22:09:44 FIM      h3 banda5_r3 (125s)
+22:09:50 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 22:09:52 INICIO   h2 perda1_r3
+22:09:55 Abrindo Chrome: protocolo=h2 cenario=perda1_r3
+2026-11-14 22:12:04 FIM      h2 perda1_r3 (125s)
+22:12:10 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 22:12:12 INICIO   h2 lat50_r3
+22:12:12 Abrindo Chrome: protocolo=h2 cenario=lat50_r3
+2026-11-14 22:14:22 FIM      h2 lat50_r3 (125s)
+22:14:28 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 22:14:30 INICIO   h3 base_r3
+22:14:30 Abrindo Chrome: protocolo=h3 cenario=base_r3
+2026-11-14 22:16:39 FIM      h3 base_r3 (125s)
+22:16:45 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 22:16:47 INICIO   h2 banda5_r3
+22:16:47 Abrindo Chrome: protocolo=h2 cenario=banda5_r3
+2026-11-14 22:18:57 FIM      h2 banda5_r3 (125s)
+22:19:02 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 22:19:05 INICIO   h1 lat200_r3
+22:19:05 Abrindo Chrome: protocolo=h1 cenario=lat200_r3
+2026-11-14 22:21:20 FIM      h1 lat200_r3 (130s)
+22:21:27 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 22:21:29 INICIO   h1 perda5_r3
+22:21:30 Abrindo Chrome: protocolo=h1 cenario=perda5_r3
+2026-11-14 22:23:40 FIM      h1 perda5_r3 (125s)
+22:23:46 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-14 22:23:48 INICIO   h1 banda5_r3
+22:23:48 Abrindo Chrome: protocolo=h1 cenario=banda5_r3
+2026-11-14 22:25:57 FIM      h1 banda5_r3 (125s)
+22:26:03 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 22:26:05 INICIO   h2 banda2_r3
+22:26:05 Abrindo Chrome: protocolo=h2 cenario=banda2_r3
+2026-11-14 22:28:19 FIM      h2 banda2_r3 (130s)
+22:28:25 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 22:28:27 INICIO   h1 base_r3
+22:28:27 Abrindo Chrome: protocolo=h1 cenario=base_r3
+2026-11-14 22:30:37 FIM      h1 base_r3 (125s)
+22:30:42 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 22:30:44 INICIO   h3 banda1_r3
+22:30:45 Abrindo Chrome: protocolo=h3 cenario=banda1_r3
+2026-11-14 22:37:45 FIM      h3 banda1_r3 (415s)
+22:37:50 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 22:37:52 INICIO   h3 banda2_r3
+22:41:05 Abrindo Chrome: protocolo=h3 cenario=banda2_r3
+2026-11-14 22:43:14 FIM      h3 banda2_r3 (125s)
+22:43:20 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 22:43:22 INICIO   h3 perda1_r3
+22:43:22 Abrindo Chrome: protocolo=h3 cenario=perda1_r3
+2026-11-14 22:45:31 FIM      h3 perda1_r3 (125s)
+22:45:37 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 22:45:39 INICIO   h2 banda1_r3
+22:45:39 Abrindo Chrome: protocolo=h2 cenario=banda1_r3
+2026-11-14 22:47:54 FIM      h2 banda1_r3 (130s)
+22:47:59 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 22:48:01 INICIO   h1 banda2_r3
+22:48:02 Abrindo Chrome: protocolo=h1 cenario=banda2_r3
+2026-11-14 22:50:11 FIM      h1 banda2_r3 (125s)
+22:50:17 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 22:50:19 INICIO   h3 lat200_r3
+22:50:20 Abrindo Chrome: protocolo=h3 cenario=lat200_r3
+2026-11-14 22:52:35 FIM      h3 lat200_r3 (130s)
+22:52:42 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 22:52:44 INICIO   h1 banda1_r3
+22:52:44 Abrindo Chrome: protocolo=h1 cenario=banda1_r3
+2026-11-14 22:54:59 FIM      h1 banda1_r3 (130s)
+22:55:04 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 22:55:06 INICIO   h3 perda2_r3
+22:55:06 Abrindo Chrome: protocolo=h3 cenario=perda2_r3
+2026-11-14 22:57:16 FIM      h3 perda2_r3 (125s)
+22:57:22 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-14 22:57:24 INICIO   h2 lat200_r3
+22:57:24 Abrindo Chrome: protocolo=h2 cenario=lat200_r3
+2026-11-14 22:59:39 FIM      h2 lat200_r3 (130s)
+22:59:46 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 22:59:49 INICIO   h2 lat100_r3
+22:59:49 Abrindo Chrome: protocolo=h2 cenario=lat100_r3
+2026-11-14 23:01:58 FIM      h2 lat100_r3 (125s)
+23:02:05 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 23:02:07 INICIO   h1 perda2_r3
+23:02:07 Abrindo Chrome: protocolo=h1 cenario=perda2_r3
+2026-11-14 23:04:16 FIM      h1 perda2_r3 (125s)
+23:04:22 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 23:04:24 INICIO   h2 base_r3
+23:11:44 Abrindo Chrome: protocolo=h2 cenario=base_r3
+2026-11-14 23:13:54 FIM      h2 base_r3 (125s)
+23:14:00 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 23:14:02 INICIO   h3 perda5_r3
+23:14:02 Abrindo Chrome: protocolo=h3 cenario=perda5_r3
+2026-11-14 23:20:42 FIM      h3 perda5_r3 (395s)
+23:20:48 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 23:20:50 INICIO   h3 lat50_r3
+23:20:50 Abrindo Chrome: protocolo=h3 cenario=lat50_r3
+2026-11-14 23:22:59 FIM      h3 lat50_r3 (125s)
+23:23:05 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 23:23:08 INICIO   h1 lat50_r3
+23:23:08 Abrindo Chrome: protocolo=h1 cenario=lat50_r3
+2026-11-14 23:25:17 FIM      h1 lat50_r3 (125s)
+23:25:23 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 23:25:26 INICIO   h3 lat100_r3
+23:25:26 Abrindo Chrome: protocolo=h3 cenario=lat100_r3
+2026-11-14 23:27:35 FIM      h3 lat100_r3 (125s)
+2026-11-14 23:27:40 --- repeticao 4 de 5 ---
+23:27:42 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 23:27:44 INICIO   h3 perda1_r4
+23:27:44 Abrindo Chrome: protocolo=h3 cenario=perda1_r4
+2026-11-14 23:29:53 FIM      h3 perda1_r4 (125s)
+23:29:59 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 23:30:01 INICIO   h3 banda1_r4
+23:30:01 Abrindo Chrome: protocolo=h3 cenario=banda1_r4
+2026-11-14 23:36:02 FIM      h3 banda1_r4 (355s)
+23:36:07 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 23:36:09 INICIO   h1 lat50_r4
+23:36:10 Abrindo Chrome: protocolo=h1 cenario=lat50_r4
+2026-11-14 23:38:19 FIM      h1 lat50_r4 (125s)
+23:38:25 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-14 23:38:27 INICIO   h1 banda1_r4
+23:38:27 Abrindo Chrome: protocolo=h1 cenario=banda1_r4
+2026-11-14 23:40:42 FIM      h1 banda1_r4 (130s)
+23:40:47 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 23:40:50 INICIO   h3 lat100_r4
+23:40:50 Abrindo Chrome: protocolo=h3 cenario=lat100_r4
+2026-11-14 23:42:59 FIM      h3 lat100_r4 (125s)
+23:43:06 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-14 23:43:08 INICIO   h1 lat100_r4
+23:43:08 Abrindo Chrome: protocolo=h1 cenario=lat100_r4
+2026-11-14 23:45:18 FIM      h1 lat100_r4 (125s)
+23:45:24 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-14 23:45:26 INICIO   h1 base_r4
+23:45:26 Abrindo Chrome: protocolo=h1 cenario=base_r4
+2026-11-14 23:47:36 FIM      h1 base_r4 (125s)
+23:47:42 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-14 23:47:44 INICIO   h3 perda2_r4
+23:47:44 Abrindo Chrome: protocolo=h3 cenario=perda2_r4
+2026-11-14 23:49:53 FIM      h3 perda2_r4 (125s)
+23:49:59 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 23:50:01 INICIO   h2 lat50_r4
+23:50:01 Abrindo Chrome: protocolo=h2 cenario=lat50_r4
+2026-11-14 23:52:11 FIM      h2 lat50_r4 (125s)
+23:52:17 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-14 23:52:19 INICIO   h3 lat50_r4
+23:52:19 Abrindo Chrome: protocolo=h3 cenario=lat50_r4
+2026-11-14 23:54:28 FIM      h3 lat50_r4 (125s)
+23:54:35 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-14 23:54:37 INICIO   h3 perda5_r4
+23:54:37 Abrindo Chrome: protocolo=h3 cenario=perda5_r4
+2026-11-14 23:56:46 FIM      h3 perda5_r4 (125s)
+23:56:52 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-14 23:56:54 INICIO   h2 perda1_r4
+23:56:54 Abrindo Chrome: protocolo=h2 cenario=perda1_r4
+2026-11-14 23:59:04 FIM      h2 perda1_r4 (125s)
+23:59:09 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-14 23:59:11 INICIO   h2 banda2_r4
+23:59:11 Abrindo Chrome: protocolo=h2 cenario=banda2_r4
+2026-11-15 00:01:21 FIM      h2 banda2_r4 (125s)
+00:01:27 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-15 00:01:29 INICIO   h1 perda1_r4
+00:01:29 Abrindo Chrome: protocolo=h1 cenario=perda1_r4
+2026-11-15 00:03:38 FIM      h1 perda1_r4 (125s)
+00:03:44 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 00:03:46 INICIO   h2 perda2_r4
+00:03:46 Abrindo Chrome: protocolo=h2 cenario=perda2_r4
+2026-11-15 00:05:55 FIM      h2 perda2_r4 (125s)
+00:06:01 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 00:06:03 INICIO   h2 base_r4
+00:06:03 Abrindo Chrome: protocolo=h2 cenario=base_r4
+2026-11-15 00:11:18 FIM      h2 base_r4 (310s)
+00:11:24 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 00:11:26 INICIO   h1 perda5_r4
+00:11:26 Abrindo Chrome: protocolo=h1 cenario=perda5_r4
+2026-11-15 00:13:35 FIM      h1 perda5_r4 (125s)
+00:13:41 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-15 00:13:43 INICIO   h2 lat100_r4
+00:13:44 Abrindo Chrome: protocolo=h2 cenario=lat100_r4
+2026-11-15 00:15:53 FIM      h2 lat100_r4 (125s)
+00:16:00 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-15 00:16:02 INICIO   h3 lat200_r4
+00:16:03 Abrindo Chrome: protocolo=h3 cenario=lat200_r4
+2026-11-15 00:18:12 FIM      h3 lat200_r4 (125s)
+00:18:20 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-15 00:18:22 INICIO   h1 banda2_r4
+00:18:22 Abrindo Chrome: protocolo=h1 cenario=banda2_r4
+2026-11-15 00:20:36 FIM      h1 banda2_r4 (130s)
+00:20:42 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-15 00:20:44 INICIO   h1 lat200_r4
+00:20:45 Abrindo Chrome: protocolo=h1 cenario=lat200_r4
+2026-11-15 00:23:00 FIM      h1 lat200_r4 (130s)
+00:23:07 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-15 00:23:09 INICIO   h3 banda2_r4
+00:23:09 Abrindo Chrome: protocolo=h3 cenario=banda2_r4
+2026-11-15 00:25:24 FIM      h3 banda2_r4 (130s)
+00:25:29 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-15 00:25:32 INICIO   h2 lat200_r4
+00:25:32 Abrindo Chrome: protocolo=h2 cenario=lat200_r4
+2026-11-15 00:27:47 FIM      h2 lat200_r4 (130s)
+00:27:54 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 00:27:56 INICIO   h1 banda5_r4
+00:27:56 Abrindo Chrome: protocolo=h1 cenario=banda5_r4
+2026-11-15 00:30:06 FIM      h1 banda5_r4 (125s)
+00:30:12 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 00:30:14 INICIO   h3 base_r4
+00:30:14 Abrindo Chrome: protocolo=h3 cenario=base_r4
+2026-11-15 00:32:23 FIM      h3 base_r4 (125s)
+00:32:29 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 00:32:31 INICIO   h2 perda5_r4
+00:32:31 Abrindo Chrome: protocolo=h2 cenario=perda5_r4
+2026-11-15 00:34:40 FIM      h2 perda5_r4 (125s)
+00:34:46 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 00:34:48 INICIO   h2 banda5_r4
+00:34:48 Abrindo Chrome: protocolo=h2 cenario=banda5_r4
+2026-11-15 00:36:58 FIM      h2 banda5_r4 (125s)
+00:37:04 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 00:37:06 INICIO   h3 banda5_r4
+00:37:06 Abrindo Chrome: protocolo=h3 cenario=banda5_r4
+2026-11-15 00:39:15 FIM      h3 banda5_r4 (125s)
+00:39:21 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 00:39:23 INICIO   h2 banda1_r4
+00:39:23 Abrindo Chrome: protocolo=h2 cenario=banda1_r4
+2026-11-15 00:41:38 FIM      h2 banda1_r4 (130s)
+00:41:44 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 00:41:46 INICIO   h1 perda2_r4
+00:41:46 Abrindo Chrome: protocolo=h1 cenario=perda2_r4
+2026-11-15 00:43:55 FIM      h1 perda2_r4 (125s)
+2026-11-15 00:44:00 --- repeticao 5 de 5 ---
+00:44:01 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-15 00:44:04 INICIO   h2 lat200_r5
+00:44:04 Abrindo Chrome: protocolo=h2 cenario=lat200_r5
+2026-11-15 00:46:19 FIM      h2 lat200_r5 (130s)
+00:46:26 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 00:46:28 INICIO   h1 banda5_r5
+00:46:28 Abrindo Chrome: protocolo=h1 cenario=banda5_r5
+2026-11-15 00:48:38 FIM      h1 banda5_r5 (125s)
+00:48:44 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 00:48:46 INICIO   h3 banda5_r5
+00:48:46 Abrindo Chrome: protocolo=h3 cenario=banda5_r5
+2026-11-15 00:54:36 FIM      h3 banda5_r5 (345s)
+00:54:42 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-15 00:54:44 INICIO   h3 lat200_r5
+00:54:44 Abrindo Chrome: protocolo=h3 cenario=lat200_r5
+2026-11-15 00:56:54 FIM      h3 lat200_r5 (125s)
+00:57:02 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-15 00:57:04 INICIO   h3 perda1_r5
+00:57:04 Abrindo Chrome: protocolo=h3 cenario=perda1_r5
+2026-11-15 00:59:13 FIM      h3 perda1_r5 (125s)
+00:59:19 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 00:59:21 INICIO   h3 perda5_r5
+00:59:21 Abrindo Chrome: protocolo=h3 cenario=perda5_r5
+2026-11-15 01:01:31 FIM      h3 perda5_r5 (125s)
+01:01:37 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-15 01:01:39 INICIO   h2 lat100_r5
+01:01:39 Abrindo Chrome: protocolo=h2 cenario=lat100_r5
+2026-11-15 01:03:49 FIM      h2 lat100_r5 (125s)
+01:03:55 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 01:03:57 INICIO   h1 perda5_r5
+01:03:58 Abrindo Chrome: protocolo=h1 cenario=perda5_r5
+2026-11-15 01:06:08 FIM      h1 perda5_r5 (125s)
+01:06:14 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 01:06:16 INICIO   h3 base_r5
+01:06:16 Abrindo Chrome: protocolo=h3 cenario=base_r5
+2026-11-15 01:08:25 FIM      h3 base_r5 (125s)
+01:08:31 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-15 01:08:33 INICIO   h1 banda2_r5
+01:08:33 Abrindo Chrome: protocolo=h1 cenario=banda2_r5
+2026-11-15 01:10:42 FIM      h1 banda2_r5 (125s)
+01:10:48 lat200: banda=50000kbit atraso=200ms perda=0%
+2026-11-15 01:10:50 INICIO   h1 lat200_r5
+01:10:51 Abrindo Chrome: protocolo=h1 cenario=lat200_r5
+2026-11-15 01:13:05 FIM      h1 lat200_r5 (130s)
+01:13:13 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-15 01:13:15 INICIO   h1 lat50_r5
+01:13:15 Abrindo Chrome: protocolo=h1 cenario=lat50_r5
+2026-11-15 01:15:25 FIM      h1 lat50_r5 (125s)
+01:15:31 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 01:15:33 INICIO   h3 banda1_r5
+01:15:33 Abrindo Chrome: protocolo=h3 cenario=banda1_r5
+2026-11-15 01:17:47 FIM      h3 banda1_r5 (130s)
+01:17:53 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-15 01:17:55 INICIO   h1 lat100_r5
+01:17:55 Abrindo Chrome: protocolo=h1 cenario=lat100_r5
+2026-11-15 01:20:05 FIM      h1 lat100_r5 (125s)
+01:20:11 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-15 01:20:13 INICIO   h3 banda2_r5
+01:20:14 Abrindo Chrome: protocolo=h3 cenario=banda2_r5
+2026-11-15 01:22:28 FIM      h3 banda2_r5 (130s)
+01:22:34 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 01:22:36 INICIO   h1 banda1_r5
+01:22:36 Abrindo Chrome: protocolo=h1 cenario=banda1_r5
+2026-11-15 01:28:56 FIM      h1 banda1_r5 (375s)
+01:29:02 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 01:29:04 INICIO   h2 base_r5
+01:29:04 Abrindo Chrome: protocolo=h2 cenario=base_r5
+2026-11-15 01:31:13 FIM      h2 base_r5 (125s)
+01:31:19 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-15 01:31:21 INICIO   h2 perda1_r5
+01:31:21 Abrindo Chrome: protocolo=h2 cenario=perda1_r5
+2026-11-15 01:33:31 FIM      h2 perda1_r5 (125s)
+01:33:36 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 01:33:38 INICIO   h1 perda2_r5
+01:33:38 Abrindo Chrome: protocolo=h1 cenario=perda2_r5
+2026-11-15 01:35:48 FIM      h1 perda2_r5 (125s)
+01:35:54 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-15 01:35:56 INICIO   h3 lat50_r5
+01:35:56 Abrindo Chrome: protocolo=h3 cenario=lat50_r5
+2026-11-15 01:38:05 FIM      h3 lat50_r5 (125s)
+01:38:12 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 01:38:14 INICIO   h1 base_r5
+01:38:14 Abrindo Chrome: protocolo=h1 cenario=base_r5
+2026-11-15 01:40:23 FIM      h1 base_r5 (125s)
+01:40:29 banda2: banda=2000kbit atraso=10ms perda=0%
+2026-11-15 01:40:31 INICIO   h2 banda2_r5
+01:40:31 Abrindo Chrome: protocolo=h2 cenario=banda2_r5
+2026-11-15 01:42:45 FIM      h2 banda2_r5 (130s)
+01:42:51 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 01:42:53 INICIO   h2 banda1_r5
+01:42:53 Abrindo Chrome: protocolo=h2 cenario=banda1_r5
+2026-11-15 01:45:08 FIM      h2 banda1_r5 (130s)
+01:45:13 lat50: banda=50000kbit atraso=50ms perda=0%
+2026-11-15 01:45:15 INICIO   h2 lat50_r5
+01:45:16 Abrindo Chrome: protocolo=h2 cenario=lat50_r5
+2026-11-15 01:47:25 FIM      h2 lat50_r5 (125s)
+01:47:31 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 01:47:33 INICIO   h2 banda5_r5
+01:47:33 Abrindo Chrome: protocolo=h2 cenario=banda5_r5
+2026-11-15 01:49:43 FIM      h2 banda5_r5 (125s)
+01:49:48 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 01:49:51 INICIO   h3 perda2_r5
+01:49:52 Abrindo Chrome: protocolo=h3 cenario=perda2_r5
+2026-11-15 01:52:01 FIM      h3 perda2_r5 (125s)
+01:52:07 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 01:52:09 INICIO   h2 perda5_r5
+01:52:09 Abrindo Chrome: protocolo=h2 cenario=perda5_r5
+2026-11-15 01:54:18 FIM      h2 perda5_r5 (125s)
+01:54:24 perda1: banda=50000kbit atraso=10ms perda=1%
+2026-11-15 01:54:26 INICIO   h1 perda1_r5
+01:54:26 Abrindo Chrome: protocolo=h1 cenario=perda1_r5
+2026-11-15 01:56:36 FIM      h1 perda1_r5 (125s)
+01:56:42 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 01:56:44 INICIO   h2 perda2_r5
+01:56:44 Abrindo Chrome: protocolo=h2 cenario=perda2_r5
+2026-11-15 01:59:03 FIM      h2 perda2_r5 (135s)
+01:59:09 lat100: banda=50000kbit atraso=100ms perda=0%
+2026-11-15 01:59:11 INICIO   h3 lat100_r5
+01:59:12 Abrindo Chrome: protocolo=h3 cenario=lat100_r5
+2026-11-15 02:01:21 FIM      h3 lat100_r5 (125s)
+02:01:28 rede limpa (sem limitacoes)
+2026-11-15 02:01:28 === FIM. CSVs do experimento completo na pasta: 148 ===
+2026-11-15 04:34:46 === EXPERIMENTO COMPLETO: 150 testes ===
+2026-11-15 04:34:46 --- repeticao 1 de 5 ---
+2026-11-15 04:34:46 PULANDO  h3 banda5_r1 (ja existe)
+2026-11-15 04:34:46 PULANDO  h3 banda1_r1 (ja existe)
+2026-11-15 04:34:46 PULANDO  h2 lat200_r1 (ja existe)
+2026-11-15 04:34:46 PULANDO  h2 lat50_r1 (ja existe)
+2026-11-15 04:34:46 PULANDO  h3 lat200_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 perda1_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 banda2_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h3 base_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h3 lat100_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 base_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 banda5_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 perda5_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 base_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 lat50_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h3 perda1_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h3 lat50_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 banda1_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 banda2_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 banda5_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 perda5_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 lat200_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h1 lat100_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 banda1_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 lat100_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h3 perda5_r1 (ja existe)
+2026-11-15 04:34:47 PULANDO  h2 perda1_r1 (ja existe)
+04:34:48 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 04:34:50 INICIO   h1 perda2_r1
+04:34:50 Abrindo Chrome: protocolo=h1 cenario=perda2_r1
+2026-11-15 04:36:59 FIM      h1 perda2_r1 (125s)
+2026-11-15 04:37:04 PULANDO  h3 perda2_r1 (ja existe)
+2026-11-15 04:37:04 PULANDO  h2 perda2_r1 (ja existe)
+2026-11-15 04:37:04 PULANDO  h3 banda2_r1 (ja existe)
+2026-11-15 04:37:04 --- repeticao 2 de 5 ---
+2026-11-15 04:37:04 PULANDO  h3 banda5_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h1 perda5_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h1 perda1_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h2 lat200_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h2 perda2_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h2 lat50_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h2 banda5_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h1 banda1_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h1 lat50_r2 (ja existe)
+2026-11-15 04:37:04 PULANDO  h1 banda5_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 banda2_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h2 perda1_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h2 lat100_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h1 base_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 banda1_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h1 lat200_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h2 banda2_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 lat100_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 lat200_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h2 perda5_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h2 base_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 perda5_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h2 banda1_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 perda1_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h1 lat100_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 perda2_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h1 banda2_r2 (ja existe)
+2026-11-15 04:37:05 PULANDO  h3 lat50_r2 (ja existe)
+04:37:05 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 04:37:08 INICIO   h3 base_r2
+04:37:08 Abrindo Chrome: protocolo=h3 cenario=base_r2
+2026-11-15 04:39:17 FIM      h3 base_r2 (125s)
+2026-11-15 04:39:22 PULANDO  h1 perda2_r2 (ja existe)
+2026-11-15 04:39:22 --- repeticao 3 de 5 ---
+2026-11-15 04:39:22 PULANDO  h3 lat50_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h3 banda2_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 banda1_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h3 lat200_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 lat200_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h2 lat200_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h3 perda1_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h2 perda5_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h3 perda5_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h2 banda1_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h2 perda2_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h2 banda2_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 perda2_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 base_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 banda2_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h3 base_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 lat50_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h1 perda1_r3 (ja existe)
+2026-11-15 04:39:22 PULANDO  h2 perda1_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda2_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat50_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 base_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda1_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda5_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat100_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda5_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat100_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat100_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda5_r3 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 banda5_r3 (ja existe)
+2026-11-15 04:39:23 --- repeticao 4 de 5 ---
+2026-11-15 04:39:23 PULANDO  h2 perda2_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda5_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat100_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda5_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 banda2_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 perda1_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 base_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda1_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 base_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda1_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda2_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda5_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat200_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 perda5_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 banda5_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda1_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda2_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat100_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda5_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda2_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat50_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda1_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat50_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat100_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 base_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda2_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat200_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat50_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 banda1_r4 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat200_r4 (ja existe)
+2026-11-15 04:39:23 --- repeticao 5 de 5 ---
+2026-11-15 04:39:23 PULANDO  h2 banda2_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 banda1_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda2_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat50_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda5_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda1_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda1_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda1_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 perda5_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat200_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 perda1_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 banda2_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda5_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat100_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat50_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 base_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat100_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat200_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda2_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 base_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 perda5_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 lat50_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 perda2_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda1_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 base_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 lat100_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h3 perda2_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 lat200_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h1 banda5_r5 (ja existe)
+2026-11-15 04:39:23 PULANDO  h2 banda5_r5 (ja existe)
+04:39:24 rede limpa (sem limitacoes)
+2026-11-15 04:39:24 === FIM. CSVs do experimento completo na pasta: 150 ===
+2026-11-15 04:51:46 === EXPERIMENTO COMPLETO: 150 testes ===
+2026-11-15 04:51:46 --- repeticao 1 de 5 ---
+2026-11-15 04:51:46 PULANDO  h3 banda2_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 perda1_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 banda2_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 lat200_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 banda1_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 base_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 perda1_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 lat200_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 lat100_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 perda1_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 banda2_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 lat100_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 banda5_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 perda2_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 banda5_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 perda5_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 banda1_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 base_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 perda2_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 base_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 banda1_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 perda5_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 lat100_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 lat50_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 banda5_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 lat200_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 lat50_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 perda2_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 perda5_r1 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 lat50_r1 (ja existe)
+2026-11-15 04:51:46 --- repeticao 2 de 5 ---
+2026-11-15 04:51:46 PULANDO  h1 lat50_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 banda1_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 perda1_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 banda2_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 banda1_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 lat50_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 banda5_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 perda5_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 lat200_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 perda5_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 banda2_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 banda5_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 banda1_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 base_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 banda2_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 lat200_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 perda2_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 perda2_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 lat100_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 base_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 lat200_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 lat100_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 perda5_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h1 perda2_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 perda1_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 lat100_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 lat50_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 perda1_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 banda5_r2 (ja existe)
+2026-11-15 04:51:46 PULANDO  h2 base_r2 (ja existe)
+2026-11-15 04:51:46 --- repeticao 3 de 5 ---
+2026-11-15 04:51:46 PULANDO  h1 lat50_r3 (ja existe)
+2026-11-15 04:51:46 PULANDO  h3 base_r3 (ja existe)
+04:51:47 perda2: banda=50000kbit atraso=10ms perda=2%
+2026-11-15 04:51:49 INICIO   h2 perda2_r3
+04:51:49 Abrindo Chrome: protocolo=h2 cenario=perda2_r3
+2026-11-15 04:53:59 FIM      h2 perda2_r3 (125s)
+2026-11-15 04:54:04 PULANDO  h1 perda5_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 base_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h3 perda1_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 perda1_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 lat50_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h3 perda2_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 lat200_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 perda1_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 banda2_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 banda2_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 base_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 perda5_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h3 banda5_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 banda1_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h3 lat50_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h3 lat200_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 perda2_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 lat200_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h2 lat100_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 banda1_r3 (ja existe)
+2026-11-15 04:54:04 PULANDO  h1 lat100_r3 (ja existe)
+04:54:05 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 04:54:07 INICIO   h3 banda1_r3
+04:54:07 Abrindo Chrome: protocolo=h3 cenario=banda1_r3
+2026-11-15 04:56:21 FIM      h3 banda1_r3 (130s)
+2026-11-15 04:56:26 PULANDO  h1 banda5_r3 (ja existe)
+2026-11-15 04:56:27 PULANDO  h3 lat100_r3 (ja existe)
+2026-11-15 04:56:27 PULANDO  h2 banda5_r3 (ja existe)
+04:56:27 perda5: banda=50000kbit atraso=10ms perda=5%
+2026-11-15 04:56:29 INICIO   h3 perda5_r3
+04:56:30 Abrindo Chrome: protocolo=h3 cenario=perda5_r3
+2026-11-15 04:58:39 FIM      h3 perda5_r3 (125s)
+2026-11-15 04:58:44 PULANDO  h3 banda2_r3 (ja existe)
+2026-11-15 04:58:44 --- repeticao 4 de 5 ---
+2026-11-15 04:58:44 PULANDO  h1 lat100_r4 (ja existe)
+2026-11-15 04:58:44 PULANDO  h3 banda5_r4 (ja existe)
+04:58:45 base: banda=50000kbit atraso=10ms perda=0%
+2026-11-15 04:58:47 INICIO   h2 base_r4
+04:58:47 Abrindo Chrome: protocolo=h2 cenario=base_r4
+2026-11-15 05:00:56 FIM      h2 base_r4 (125s)
+2026-11-15 05:01:01 PULANDO  h3 perda5_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h1 banda2_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h3 lat50_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h2 banda2_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h1 banda1_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h1 perda1_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h1 perda2_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h1 perda5_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h1 lat200_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h2 lat100_r4 (ja existe)
+2026-11-15 05:01:01 PULANDO  h3 banda2_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h2 lat50_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h3 perda1_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h2 banda5_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h2 lat200_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h2 perda1_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h1 lat50_r4 (ja existe)
+2026-11-15 05:01:02 PULANDO  h2 perda5_r4 (ja existe)
+05:01:02 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 05:01:04 INICIO   h3 banda1_r4
+05:01:04 Abrindo Chrome: protocolo=h3 cenario=banda1_r4
+2026-11-15 05:03:19 FIM      h3 banda1_r4 (130s)
+2026-11-15 05:03:24 PULANDO  h2 perda2_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h1 banda5_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h3 lat200_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h2 banda1_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h3 perda2_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h3 base_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h1 base_r4 (ja existe)
+2026-11-15 05:03:24 PULANDO  h3 lat100_r4 (ja existe)
+2026-11-15 05:03:24 --- repeticao 5 de 5 ---
+2026-11-15 05:03:24 PULANDO  h3 lat200_r5 (ja existe)
+2026-11-15 05:03:24 PULANDO  h2 base_r5 (ja existe)
+2026-11-15 05:03:24 PULANDO  h3 perda2_r5 (ja existe)
+05:03:25 banda5: banda=5000kbit atraso=10ms perda=0%
+2026-11-15 05:03:27 INICIO   h3 banda5_r5
+05:03:27 Abrindo Chrome: protocolo=h3 cenario=banda5_r5
+2026-11-15 05:05:36 FIM      h3 banda5_r5 (125s)
+2026-11-15 05:05:41 PULANDO  h1 perda1_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h3 base_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h2 lat200_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h3 perda1_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h3 banda2_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h1 lat200_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h2 lat100_r5 (ja existe)
+2026-11-15 05:05:41 PULANDO  h1 lat100_r5 (ja existe)
+2026-11-15 05:05:42 PULANDO  h1 banda5_r5 (ja existe)
+2026-11-15 05:05:42 PULANDO  h2 lat50_r5 (ja existe)
+2026-11-15 05:05:42 PULANDO  h1 banda2_r5 (ja existe)
+2026-11-15 05:05:42 PULANDO  h2 banda2_r5 (ja existe)
+05:05:42 banda1: banda=1000kbit atraso=10ms perda=0%
+2026-11-15 05:05:44 INICIO   h1 banda1_r5
+05:05:44 Abrindo Chrome: protocolo=h1 cenario=banda1_r5
+2026-11-15 05:07:59 FIM      h1 banda1_r5 (130s)
+2026-11-15 05:08:04 PULANDO  h2 banda5_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h1 perda5_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h2 banda1_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h3 lat50_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h2 perda5_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h3 perda5_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h1 perda2_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h2 perda1_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h3 banda1_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h2 perda2_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h3 lat100_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h1 base_r5 (ja existe)
+2026-11-15 05:08:04 PULANDO  h1 lat50_r5 (ja existe)
+05:08:05 rede limpa (sem limitacoes)
+2026-11-15 05:08:05 === FIM. CSVs do experimento completo na pasta: 150 ===

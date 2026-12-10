@@ -1,0 +1,22 @@
+#kernel
+IpInReceives                    15960              0.0
+IpInDelivers                    15960              0.0
+IpOutRequests                   16057              0.0
+IpOutTransmits                  16057              0.0
+TcpPassiveOpens                 2                  0.0
+TcpInSegs                       30                 0.0
+TcpOutSegs                      30                 0.0
+UdpInDatagrams                  15930              0.0
+UdpOutDatagrams                 16029              0.0
+TcpExtTW                        1                  0.0
+TcpExtDelayedACKs               2                  0.0
+TcpExtTCPHPHits                 6                  0.0
+TcpExtTCPPureAcks               7                  0.0
+TcpExtTCPHPAcks                 6                  0.0
+TcpExtTCPRcvCoalesce            3                  0.0
+TcpExtTCPAutoCorking            2                  0.0
+TcpExtTCPOrigDataSent           19                 0.0
+TcpExtTCPDelivered              19                 0.0
+IpExtInOctets                   1123956            0.0
+IpExtOutOctets                  64822259           0.0
+IpExtInNoECTPkts                15962              0.0

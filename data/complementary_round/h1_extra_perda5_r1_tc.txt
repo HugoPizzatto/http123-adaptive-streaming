@@ -1,0 +1,11 @@
+== enp0s8 (descida)
+qdisc netem 1: root refcnt 2 limit 10000 delay 10ms loss 5% seed 7284750985676588302
+ Sent 36279086 bytes 24110 pkt (dropped 1240, overlimits 0 requeues 0) 
+ backlog 330b 3p requeues 0
+qdisc tbf 10: parent 1:1 rate 50Mbit burst 62500b lat 100ms 
+ Sent 36279086 bytes 24110 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+== enp0s3 (subida)
+qdisc netem 8034: root refcnt 2 limit 1000 loss 5% seed 12539679603025173894
+ Sent 762648 bytes 9326 pkt (dropped 487, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
