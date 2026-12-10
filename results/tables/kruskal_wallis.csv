@@ -1,0 +1,31 @@
+condicao,metrica,H,p_valor,significativo_5pct
+base,Tempo de início,5.18,0.07502004008532698,False
+base,Taxa de bits média,2.7999999999999914,0.24659696394160757,False
+base,Tempo travado,,,
+lat50,Tempo de início,9.979999999999997,0.006805664492230557,True
+lat50,Taxa de bits média,1.0769230769230769,0.5836454781435741,False
+lat50,Tempo travado,,,
+lat100,Tempo de início,9.620000000000005,0.008147859697679966,True
+lat100,Taxa de bits média,0.5931297709923737,0.7433673919371597,False
+lat100,Tempo travado,,,
+lat200,Tempo de início,11.18,0.0037350278646880674,True
+lat200,Taxa de bits média,0.4061895551257253,0.8162008802293805,False
+lat200,Tempo travado,,,
+perda1,Tempo de início,2.9903398926654807,0.22421049774070256,False
+perda1,Taxa de bits média,10.906666666666666,0.004282007516977579,True
+perda1,Tempo travado,,,
+perda2,Tempo de início,3.420000000000009,0.1808657926171213,False
+perda2,Taxa de bits média,4.070769230769232,0.13063023044446206,False
+perda2,Tempo travado,2.0,0.36787944117144245,False
+perda5,Tempo de início,7.277996422182469,0.026278656450278937,True
+perda5,Taxa de bits média,9.420000000000009,0.00900477758243652,True
+perda5,Tempo travado,6.897810218978102,0.03178041340914881,True
+banda5,Tempo de início,2.5799999999999983,0.27527078308975256,False
+banda5,Taxa de bits média,2.5687612208258526,0.27682199120128465,False
+banda5,Tempo travado,,,
+banda2,Tempo de início,2.784973166368516,0.24845672755795872,False
+banda2,Taxa de bits média,13.29113924050633,0.001299767833273697,True
+banda2,Tempo travado,,,
+banda1,Tempo de início,6.631842576028627,0.03630058986879435,True
+banda1,Taxa de bits média,9.413620071684583,0.00903354836465739,True
+banda1,Tempo travado,,,
